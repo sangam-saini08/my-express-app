@@ -40,9 +40,9 @@ npm install
 
 ```env
 PORT=3000
-MONGO_URI=mongodb://127.0.0.1:27017/my-express-app
+MONGO_URI=mongodb_URI
 JWT_SECRET=your_jwt_secret
-NODE_ENV=development
+NODE_ENV=development or production
 ```
 
 3. Run in development mode:
